@@ -1,3 +1,4 @@
+<img width="2172" height="724" alt="67332b41-f6a7-4603-95d3-4042c80390c1" src="https://github.com/user-attachments/assets/fe357241-fe08-4238-9520-71dddc937e0e" />
 ## Hi there 👋
 # Hi, I'm Birhanu Mihret 👋
 
