@@ -1,5 +1,6 @@
 
-## ![Uploading Birhanu.png…]()
+<img width="2056" height="765" alt="Birhanu" src="https://github.com/user-attachments/assets/c54fb405-ef2d-4072-807b-d025f7313f00" />
+
 Hi there 👋
 ## I'm Birhanu Mihret 👋
 
