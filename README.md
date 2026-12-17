@@ -59,9 +59,10 @@ I enjoy designing, developing, and building modern software applications that so
 | Cafeteria Management System | Completed |
 | Computer Science Repair and Maintenance System | Completed |
 | Personal Websites | Completed |
-| Student Information Management System | In Progress |
+| Student Information Management System | completd |
 | University Management System | Designed |
 | Fingerprint Attendance Management System | Planned |
+| CRMS|completd|
 
 ---
 
