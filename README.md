@@ -4,7 +4,7 @@
 Hi there 👋
 ## I'm Birhanu Mihret 👋
 
-### Full-Stack Developer | Computer Science Student | Freelance Developer
+### Full-Stack Developer & Freelance Developer
 
 Welcome to my GitHub profile!
 
